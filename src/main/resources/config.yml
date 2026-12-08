@@ -1,0 +1,42 @@
+spawn:
+  configured: false
+  world: world
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+protection:
+  block-break: true
+  block-place: true
+  trample-farmland: true
+  block-chat: true
+  block-pvp: true
+  block-damage: true
+  block-drop: true
+  block-pickup: true
+  block-interact: true
+  block-hunger: true
+  block-mob-spawn: true
+  block-weather: true
+  block-explosions: true
+  block-fire-spread: true
+  block-leaf-decay: true
+
+player:
+  teleport-on-join: true
+  teleport-on-respawn: true
+  void-teleport: true
+  void-y-level: 0.0
+  gamemode: ADVENTURE
+  clear-inventory-on-join: false
+  heal-on-join: true
+  hide-join-message: true
+  hide-quit-message: true
+  hide-death-message: true
+
+world:
+  lock-time: true
+  time: 6000
+  enabled-worlds: []

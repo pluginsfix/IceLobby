@@ -1,0 +1,50 @@
+name: IceLobby
+version: ${project.version}
+main: pluginsfix.icelobby.IceLobby
+api-version: '1.21'
+folia-supported: true
+author: pluginsfix
+description: Full lobby protection and spawn management plugin for Paper and Folia
+
+commands:
+  spawn:
+    description: Teleport to the lobby spawn
+    usage: /spawn
+  setspawn:
+    description: Set the lobby spawn point
+    usage: /setspawn
+    permission: icelobby.admin
+  icelobby:
+    description: Manage IceLobby plugin
+    usage: /icelobby reload
+    permission: icelobby.admin
+
+permissions:
+  icelobby.admin:
+    description: Full administrative access to IceLobby
+    default: op
+    children:
+      icelobby.bypass.build: true
+      icelobby.bypass.chat: true
+      icelobby.bypass.pvp: true
+      icelobby.bypass.drop: true
+      icelobby.bypass.pickup: true
+      icelobby.bypass.interact: true
+  icelobby.bypass.build:
+    description: Bypass block break and place restrictions
+    default: op
+  icelobby.bypass.chat:
+    description: Bypass chat restriction in lobby
+    default: op
+  icelobby.bypass.pvp:
+    description: Bypass PvP and damage restriction in lobby
+    default: op
+  icelobby.bypass.drop:
+    description: Bypass item drop restriction in lobby
+    default: op
+  icelobby.bypass.pickup:
+    description: Bypass item pickup restriction in lobby
+    default: op
+  icelobby.bypass.interact:
+    description: Bypass block and entity interaction restriction in lobby
+    default: op
